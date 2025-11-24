@@ -1,13 +1,13 @@
 # ✂️ Rock – Paper – Scissors (Sten – Sax – Påse)
 
-A simple and fun **Rock–Paper–Scissors game** built in **JavaScript**, where the player chooses Sten/Sax/Påse and the computer picks a random option.  
+A simple and fun Rock–Paper–Scissors game built in JavaScript, where the player chooses Sten/Sax/Påse and the computer picks a random option.  
 The game compares both choices and determines the winner. The score updates after every round.
 
 ---
 
 ## 🚀 Features
 
-- Three player buttons: **Sten**, **Sax**, **Påse**
+- Three player buttons: Rock, Scissors, Paper
 - Computer chooses randomly
 - Scoreboard for both player and computer
 - Displays round result clearly
@@ -39,9 +39,9 @@ rps-game/
 
 1. Player clicks a button
 2. Computer selects one of:
-   - `"sten"`
-   - `"sax"`
-   - `"påse"`
+   - `"Rock"`
+   - `"Scissors"`
+   - `"Paper"`
 3. JS compares both values and checks who wins
 
 # Rock – Paper – Scissors
@@ -85,5 +85,3 @@ The script file `script.js` contains more comments and exposes `playRound()` and
 - Add a reset button to clear scores
 - Show computer's choice as an icon or image
 - Add animations for button clicks or round results
-
-Enjoy! If you want, I can also rename this file to `README.md` so it shows up nicely on GitHub.
